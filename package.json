@@ -1,0 +1,15 @@
+{
+  "name": "loanverify-rag",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LoanVerify RAG - AI-assisted NBFC Industry Loan Document Verification & RAG Engine",
+  "scripts": {
+    "start": "npm --prefix apps/web run dev",
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "preview": "npm --prefix apps/web run preview"
+  },
+  "workspaces": [
+    "apps/web"
+  ]
+}
