@@ -1,0 +1,37 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+apps/web/node_modules/
+.venv/
+venv/
+env/
+
+# Build outputs
+dist/
+apps/web/dist/
+build/
+
+# Python caches & tests
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases & runtime storage
+*.db
+*.sqlite
+*.sqlite3
+storage/
+
+# Vercel local state
+.vercel/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
