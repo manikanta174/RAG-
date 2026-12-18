@@ -3,12 +3,14 @@
   "services": {
     "frontend": {
       "root": "apps/web",
+      "framework": "vite",
       "rewrites": [
         { "source": "/(.*)", "destination": "/index.html" }
       ]
     },
     "backend": {
       "root": "apps/api",
+      "framework": "fastapi",
       "entrypoint": "main:app"
     }
   },
@@ -17,4 +19,3 @@
     { "source": "/(.*)", "destination": { "service": "frontend" } }
   ]
 }
-
